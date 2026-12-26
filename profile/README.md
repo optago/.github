@@ -1,6 +1,6 @@
 # Óptago
 
-![Animação de abertura Óptago com o octógono verde-lima.](https://raw.githubusercontent.com/optago/.github/8b6273978aac8757ff781a8bbd328b4f590a1a48/profile/assets/optago-abertura.gif)
+![Animação de abertura da Optago com o símbolo Primeiro Byte em verde-lima.](https://raw.githubusercontent.com/optago/.github/main/profile/assets/optago-abertura.gif)
 
 Desenvolvemos sites, sistemas e aplicativos para empresas. De Curitiba (PR), mantemos produtos próprios e conduzimos projetos sob medida, do levantamento de requisitos à manutenção.
 
