@@ -1,4 +1,4 @@
-# Óptago
+# Optago
 
 ![Animação de abertura da Optago com o símbolo Primeiro Byte em verde-lima.](https://raw.githubusercontent.com/optago/.github/main/profile/assets/optago-abertura.gif)
 
@@ -28,7 +28,7 @@ Ferramentas próprias, usadas por outras empresas todos os dias.
 
 | Produto | Descrição | Link |
 | --- | --- | --- |
-| 🎨 **UI Óptago** | Design system em CSS puro e JavaScript vanilla, com temas claro e escuro, para acelerar interfaces consistentes. | [ui.optago.com.br](https://ui.optago.com.br) |
+| 🎨 **UI Optago** | Design system em CSS puro e JavaScript vanilla, com temas claro e escuro, para acelerar interfaces consistentes. | [ui.optago.com.br](https://ui.optago.com.br) |
 | 🧾 **Comanda Rápida** | Sistema de gestão completo e eficiente, pensado para o dia a dia de pequenas e médias empresas. | [comandarapida.com.br](https://comandarapida.com.br) |
 | 📈 **Stats Rails** | Análise de acessos e eventos, monitoramento de uptime e alertas para sites e sistemas web. | [statsrails.com](https://statsrails.com) |
 | 🔎 **Brasil Buscador** | CEPs, NCMs e muita outra informação pública organizada, cruzada e fácil de buscar. | [brasilbuscador.com.br](https://brasilbuscador.com.br) |
@@ -42,7 +42,7 @@ Sob demanda, para empresas que precisam de tecnologia sob medida.
 - 🧭 **Consultorias diversas de T.I.**: diagnóstico e apoio técnico para decisões de infraestrutura, segurança e arquitetura.
 - 📱 **Apps personalizados, do zero ao ar**: aplicativos sob medida para operações que não cabem em soluções genéricas, do levantamento de requisitos à manutenção contínua.
 
-## 🏛️ Os três pilares da Óptago
+## 🏛️ Os três pilares da Optago
 
 | 🔐 Segurança | 🕵️ Privacidade | ⚡ Performance |
 | --- | --- | --- |
@@ -54,6 +54,6 @@ Resposta direta, sem formulário e sem espera.
 
 [![WhatsApp](https://img.shields.io/badge/+55_41_9_9928--4779-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+5541999284779)
 [![Instagram](https://img.shields.io/badge/@optagobr-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/optagobr)
-[![LinkedIn](https://img.shields.io/badge/Óptago-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/optago)
+[![LinkedIn](https://img.shields.io/badge/Optago-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/optago)
 
 📍 R. Conselheiro Laurindo, 600, Centro, Curitiba - PR, 80060-100

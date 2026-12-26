@@ -1,4 +1,4 @@
-# Óptago
+# Optago
 
 ![Animação de abertura da Optago com o símbolo Primeiro Byte em verde-lima.](https://raw.githubusercontent.com/optago/.github/main/profile/assets/optago-abertura.gif)
 
@@ -24,7 +24,7 @@ Sistema de gestão para bares, restaurantes e pequenos comércios. Centraliza co
 
 Para quem administra sites e aplicações web e precisa medir audiência e acompanhar a disponibilidade. Registra visitas e eventos sem cookies por meio de um script no site, monitora a disponibilidade dos serviços e reúne alertas e páginas de status em um mesmo painel.
 
-[Acessar o Stats Rails com a conta Óptago](https://statsrails.optago.app.br/)
+[Acessar o Stats Rails com a conta Optago](https://statsrails.optago.app.br/)
 
 ### Brasil Buscador
 
@@ -36,18 +36,18 @@ Portal aberto para consultar dados públicos brasileiros em um só lugar. Reúne
 
 Sistema para equipes que administram veículos e motoristas em uma ou mais empresas. Registra viagens, movimentações, abastecimentos e manutenções. Permite guardar fotos e anexos, acompanhar estoque, posição e quilometragem de pneus e exportar relatórios em CSV.
 
-[Acessar o Frota Info com a conta Óptago](https://frotainfo.optago.app.br/)
+[Acessar o Frota Info com a conta Optago](https://frotainfo.optago.app.br/)
 
-### Óptago Hub
+### Optago Hub
 
-Aplicativo Android que reúne os sistemas liberados para a conta da pessoa usuária. Com o login único da Óptago, é possível abrir os sistemas pelo celular, consultar avisos e receber notificações. O SSO Óptago também é a porta de entrada para quem acessa pelo navegador.
+Aplicativo Android que reúne os sistemas liberados para a conta da pessoa usuária. Com o login único da Optago, é possível abrir os sistemas pelo celular, consultar avisos e receber notificações. O SSO Optago também é a porta de entrada para quem acessa pelo navegador.
 
 [Conheça o app Android](https://mobile.optago.app.br/) · [Entrar pela web](https://sso.optago.app.br/)
 
 ## Bibliotecas para desenvolvimento
 
-- **UI Óptago.** Biblioteca para web com CSS e JavaScript vanilla, temas claro e escuro, tokens, layout de aplicação e componentes reutilizáveis. O manual reúne exemplos e trechos de código para copiar. [Manual e exemplos](https://ui.optago.com.br/) · [Pacote npm](https://www.npmjs.com/package/ui-optago)
-- **UI Óptago para React Native.** Biblioteca em TypeScript para interfaces móveis com os mesmos tokens de marca, componentes nativos e suporte aos temas claro, escuro e do sistema. [Pacote npm](https://www.npmjs.com/package/ui-optago-rn)
+- **UI Optago.** Biblioteca para web com CSS e JavaScript vanilla, temas claro e escuro, tokens, layout de aplicação e componentes reutilizáveis. O manual reúne exemplos e trechos de código para copiar. [Manual e exemplos](https://ui.optago.com.br/) · [Pacote npm](https://www.npmjs.com/package/ui-optago)
+- **UI Optago para React Native.** Biblioteca em TypeScript para interfaces móveis com os mesmos tokens de marca, componentes nativos e suporte aos temas claro, escuro e do sistema. [Pacote npm](https://www.npmjs.com/package/ui-optago-rn)
 
 ## Projetos sob medida
 
