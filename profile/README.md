@@ -8,46 +8,43 @@ Desenvolvemos sites, sistemas e aplicativos para empresas. De Curitiba (PR), man
 
 ## Produtos
 
-### Estoque NFe
+### Brasil Buscador
 
-Para empresas que recebem notas fiscais de fornecedores e querem reduzir a digitação na entrada de mercadorias. O sistema captura NF-e emitidas para a empresa pela SEFAZ, também aceita importação de XML e automatiza a entrada de produtos no estoque com apoio de IA. Reúne notas, fornecedores, produtos e pendências para acompanhar o que já foi processado.
+Portal gratuito de dados públicos brasileiros, sem cadastro. Reúne consultas de CEP, CNPJ, NCM, Tabela FIPE, câmbio, feriados e outras informações, também disponíveis por API para integração com outros sistemas.
 
-[Conheça o Estoque NFe](https://estoquenfe.com.br/) · [API REST](https://estoquenfe.com.br/api-docs) · [Integração MCP](https://estoquenfe.com.br/mcp-docs)
+[Conheça o Brasil Buscador](https://brasilbuscador.com.br)
 
-### Comanda Rápida
+### Emissor Optago
 
-Sistema de gestão para bares, restaurantes e pequenos comércios. Centraliza comandas, pedidos e vendas no ponto de venda e reúne cadastros, estoque, financeiro e relatórios. Também oferece recursos para documentos fiscais, cobranças e entregas.
+Centraliza a emissão e a captura de NF-e e NFS-e, com acesso a múltiplos emitentes conforme as permissões de cada usuário. Oferece API e servidor MCP para integrar a emissão fiscal aos sistemas da empresa.
 
-[Conheça o Comanda Rápida](https://comandarapida.com.br/) · [Página de teste](https://comandarapida.com.br/testegratis)
+[Conheça o Emissor Optago](https://emissor.optago.com.br)
 
 ### Stats Rails
 
-Para quem administra sites e aplicações web e precisa medir audiência e acompanhar a disponibilidade. Registra visitas e eventos sem cookies por meio de um script no site, monitora a disponibilidade dos serviços e reúne alertas e páginas de status em um mesmo painel.
+Análise de acessos e eventos sem cookies para sites e aplicações web. Reúne métricas de audiência, monitoramento de disponibilidade, alertas e páginas públicas de status.
 
-[Acessar o Stats Rails com a conta Optago](https://statsrails.optago.app.br/)
-
-### Brasil Buscador
-
-Portal aberto para consultar dados públicos brasileiros em um só lugar. Reúne pesquisas por CEP, CNPJ e NCM, além de informações como câmbio, Tabela FIPE e feriados. Serve tanto para consultas pontuais quanto para encontrar dados usados em rotinas de cadastro e operação.
-
-[Consultar dados no Brasil Buscador](https://brasilbuscador.com.br/)
+[Conheça o Stats Rails](https://statsrails.optago.com.br)
 
 ### Frota Info
 
-Sistema para equipes que administram veículos e motoristas em uma ou mais empresas. Registra viagens, movimentações, abastecimentos e manutenções. Permite guardar fotos e anexos, acompanhar estoque, posição e quilometragem de pneus e exportar relatórios em CSV.
+Gestão de veículos, viagens, abastecimentos, manutenções, motoristas e pneus. Reúne informações da frota, acompanhamento de custos e relatórios com exportação em CSV.
 
-[Acessar o Frota Info com a conta Optago](https://frotainfo.optago.app.br/)
+[Conheça o Frota Info](https://frotainfo.optago.com.br)
 
-### Optago Hub
+### Telha Gestão
 
-Aplicativo Android que reúne os sistemas liberados para a conta da pessoa usuária. Com o login único da Optago, é possível abrir os sistemas pelo celular, consultar avisos e receber notificações. O SSO Optago também é a porta de entrada para quem acessa pelo navegador.
+Sistema de gestão para fábricas de telhas que integra pedidos, ordens de produção e serviço, estoque por lote, entregas, relatórios e emissão fiscal pelo Emissor Optago.
 
-[Conheça o app Android](https://mobile.optago.app.br/) · [Entrar pela web](https://sso.optago.app.br/)
+[Conheça o Telha Gestão](https://telhagestao.optago.com.br)
 
-## Bibliotecas para desenvolvimento
+### Optago UI
 
-- **UI Optago.** Biblioteca para web com CSS e JavaScript vanilla, temas claro e escuro, tokens, layout de aplicação e componentes reutilizáveis. O manual reúne exemplos e trechos de código para copiar. [Manual e exemplos](https://ui.optago.com.br/) · [Pacote npm](https://www.npmjs.com/package/ui-optago)
-- **UI Optago para React Native.** Biblioteca em TypeScript para interfaces móveis com os mesmos tokens de marca, componentes nativos e suporte aos temas claro, escuro e do sistema. [Pacote npm](https://www.npmjs.com/package/ui-optago-rn)
+Biblioteca gratuita de interfaces web em CSS e JavaScript, com componentes reutilizáveis, modelos de tela, temas claro e escuro e documentação com exemplos. Distribuída sob licença MIT, inclusive para uso comercial.
+
+[Manual e exemplos](https://ui.optago.com.br)
+
+[Conheça todos os produtos](https://optago.com.br/produtos/)
 
 ## Projetos sob medida
 
